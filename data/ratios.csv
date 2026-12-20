@@ -1,0 +1,13 @@
+feature,formula,purpose
+cyclomatic_per_loc,v(g)/(loc+1),Relative control flow complexity
+design_per_cyclomatic,iv(g)/(v(g)+1),Relative design complexity
+essential_per_cyclomatic,ev(g)/(v(g)+1),Relative essential complexity
+branch_per_loc,branchCount/(loc+1),Branch density
+comment_per_loc,lOComment/(loc+1),Comment density
+blank_per_loc,lOBlank/(loc+1),Blank line density
+token_per_loc,n/(loc+1),Token density
+operator_diversity,uniq_Op/(total_Op+1),Operator diversity proxy
+operand_diversity,uniq_Opnd/(total_Opnd+1),Operand diversity proxy
+effort_per_loc,e/(loc+1),Effort relative to size
+volume_per_loc,v/(loc+1),Volume relative to size
+code_per_loc,lOCode/(loc+1),Code line density proxy

@@ -1,0 +1,24 @@
+column,category,meaning,role
+id,identifier,Sequential module record identifier; source label ordering creates leakage,Excluded
+loc,size,Lines of code measure,Predictor
+v(g),McCabe,Cyclomatic complexity,Predictor
+ev(g),McCabe,Essential complexity,Predictor
+iv(g),McCabe,Design or integration complexity,Predictor
+n,Halstead,Program length,Predictor
+v,Halstead,Program volume,Predictor
+l,Halstead,Program level,Predictor
+d,Halstead,Program difficulty,Predictor
+i,Halstead,Intelligent content,Predictor
+e,Halstead,Programming effort,Predictor
+b,Halstead,Estimated bugs metric derived from code vocabulary; not observed defect count,Predictor
+t,Halstead,Estimated programming time,Predictor
+lOCode,size,Code line measure,Predictor
+lOComment,size,Comment line count,Predictor
+lOBlank,size,Blank line count,Predictor
+locCodeAndComment,size,Lines containing code and comment,Predictor
+uniq_Op,vocabulary,Unique operators,Predictor
+uniq_Opnd,vocabulary,Unique operands,Predictor
+total_Op,vocabulary,Total operators,Predictor
+total_Opnd,vocabulary,Total operands,Predictor
+branchCount,control flow,Branch count metric,Predictor
+defects,label,True if module has recorded defect; False otherwise,Target

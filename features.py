@@ -1,0 +1,15 @@
+def engineer(x):
+    x=x.copy()
+    x['cyclomatic_per_loc']=x['v(g)']/(x['loc']+1)
+    x['design_per_cyclomatic']=x['iv(g)']/(x['v(g)']+1)
+    x['essential_per_cyclomatic']=x['ev(g)']/(x['v(g)']+1)
+    x['branch_per_loc']=x.branchCount/(x['loc']+1)
+    x['comment_per_loc']=x.lOComment/(x['loc']+1)
+    x['blank_per_loc']=x.lOBlank/(x['loc']+1)
+    x['token_per_loc']=x.n/(x['loc']+1)
+    x['operator_diversity']=x.uniq_Op/(x.total_Op+1)
+    x['operand_diversity']=x.uniq_Opnd/(x.total_Opnd+1)
+    x['effort_per_loc']=x.e/(x['loc']+1)
+    x['volume_per_loc']=x.v/(x['loc']+1)
+    x['code_per_loc']=x.lOCode/(x['loc']+1)
+    return x
