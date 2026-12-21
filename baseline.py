@@ -13,3 +13,15 @@ def baseline():
         ('scale', StandardScaler()),
         ('classifier', LogisticRegression(C=0.3, max_iter=1500, random_state=42))
     ])
+
+def loc_baseline():
+    """Compare the full feature set with module size alone."""
+    return Pipeline([
+        ('size', FunctionTransformer(select_loc, validate=False)),
+        ('impute', SimpleImputer()),
+        ('classifier', LogisticRegression(max_iter=800, random_state=42))
+    ])
+
+
+def select_loc(frame):
+    return frame[['loc']]
