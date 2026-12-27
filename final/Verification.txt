@@ -1,0 +1,16 @@
+Verification record — December 19, 2026
+PASS HTTP: evidence, 2 dataset pages, sample, single inference, full 498-row batch, descending ranking, ID retention, invalid-input rejection, 7 static assets, five-model audit and learning curve.
+PASS exact CM1 parity: n=496, confusion [[94,354],[1,47]], AP=0.260608140797, AUC=0.778669084821.
+PASS JavaScript syntax: node --check app/app.js.
+PENDING: actual rendered browser interaction test. Chromium executable absent from runtime; no screenshot or UI interaction pass is claimed. test_app.py supplied for local verification.
+PASS retained prior executed notebook outputs; supplementary evidence cell executed separately on December 19. Full amended notebook not rerun end-to-end.
+PASS supplementary audit: five fixed model families, 5 outer × 3 inner grouped folds; exact earlier outer-fold membership checked; all 54,425 per-model held-out predictions stored. Learning curve 20 fitted models.
+PASS prior optimization checkpoint: adoption rule failed; current Extra Trees retained.
+PASS revised HTTP integration: existing endpoints and CM1 results reproduced; static JS syntax checked.
+
+Member 3 follow-up verification - 2026-12-27
+Local assembly of Member 2, 3 and 4 payloads, Python 3.12, scikit-learn 1.8.0, joblib 1.6.0.
+PASS python verify_api.py - initial assembly, 498 predictions, 496 benchmark rows, confusion matrix [[94,354],[1,47]].
+PASS separate Node Playwright / Chrome check - six views, single and batch prediction, CSV export with 498 data rows, theme toggle, 390px overview and no JavaScript page errors.
+PENDING python test_app.py - corrected test compiled. Python Playwright installation was still in progress at packaging.
+No new full training or notebook run was performed during this check.
