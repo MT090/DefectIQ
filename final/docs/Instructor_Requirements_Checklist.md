@@ -1,0 +1,11 @@
+# Instructor requirements (Tibebu's email)
+- Baseline + 3–4 suitable alternative algorithms: fixed principal audit uses Logistic Regression, RBF SVM, Random Forest, Gradient Boosting and Extra Trees. Wider historical candidate set retained.
+- Avoid leakage: identifiers excluded, identical metric profiles grouped, inner thresholds and preprocessing trained only on training partitions. Exact fold membership checked against historical predictions. Both datasets already explored, so retrospective.
+- Cross-validation: 5 outer × 3 inner grouped folds.
+- Appropriate metrics: accuracy, recall, precision, AP, ROC-AUC and confusion measures; prior analysis includes F1/F2 and balanced accuracy.
+- Overfitting: measured train and validation AP, AUC, accuracy and recall for every candidate/fold; learning curve for Extra Trees.
+- Complexity: per-fold fit time, scoring speed and compressed pipeline size; report median, hardware-dependent.
+- Reproducibility: exact files, seed, fixed model settings, all saved CSVs, executed notebook and reproducible scripts. Run validation_study.py to repeat.
+- Final selection: prior inner-selected Extra Trees retained. New optimization rejected because it reduced recall; no outer-label tuning. 
+- Presentation: 20-slide Evidence Edition is included in docs/ (editable PowerPoint and slide-only PDF). Four-person allocation and complete read-aloud notes. Editable Slides: https://chatgpt.com/space/page_dcebf28a25e481918b8295a905deb466
+- Before submission: complete team leader/member/student ID/course/date on report and deck, check dataset source if known, rehearse, test browser on presentation laptop. Do not claim production readiness, fresh independent confirmation or a guaranteed AI-detector score.
