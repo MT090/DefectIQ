@@ -6,8 +6,10 @@ For example, if a team can review 20 of 100 modules in extra depth, it can start
 
 ## Choose a starting point
 
-- **Cloned this repository?** [Run the model comparison](#run-the-model-comparison) in a terminal.
-- **Have the full project folder with server.py and app/?** [Launch the browser app](#launch-the-browser-app). The web server and trained model are packaged separately from this branch.
+- **Final submission:** [final/README.md](final/README.md) — complete application, model, notebook, reports and experiment evidence. Start in the final/ directory.
+- **Research checkpoint:** the root scripts and evidence below preserve the initial grouped baseline work and previous pull requests. [Run the model comparison](#run-the-model-comparison) in a terminal.
+
+The final submission is a historical research prototype, not a production testing replacement. It includes a separate five-model audit, nested grouped validation and a capacity-limited ranking analysis.
 
 ## Run the model comparison
 
@@ -43,9 +45,10 @@ If the fold check fails, confirm you installed the versions in requirements.txt.
 
 ## Launch the browser app
 
-Open a new PowerShell window in the **full project folder** containing server.py, app/, models/ and its own requirements.txt. The app uses a trained Extra Trees model for scoring. The two logistic regression models above are research baselines.
+Open a new PowerShell window in the repository root. The commands below enter the **final/** directory containing server.py, app/, models/ and its own requirements.txt. The app uses a trained Extra Trees model for scoring. The two logistic regression models above are research baselines.
 
 ~~~powershell
+cd final
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe server.py
@@ -62,3 +65,4 @@ Press **Ctrl+C** in PowerShell to stop the server.
 ## Further reading
 
 [Metric definitions](data/dictionary.csv) · [Exploratory analysis](eda.md) · [Evaluation](evaluation.md) · [Study protocol](protocol.md)
+
