@@ -1,0 +1,3 @@
+# Preserve the exact submitted research artifact bytes, including the dataset hash.
+# This prevents Windows core.autocrlf from changing training-data checksums.
+/final/** -text
