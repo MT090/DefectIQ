@@ -1,0 +1,15 @@
+{
+  "same_outer_fold_membership": true,
+  "records": 10885,
+  "accuracy_delta_pp": 0.4042259990813035,
+  "recall_delta_pp": -0.5698005698005698,
+  "accuracy_interval_pp": [
+    -0.04457162881023206,
+    0.8744075462362703
+  ],
+  "recall_interval_pp": [
+    -1.1845703412745723,
+    0.0
+  ],
+  "interpretation": "Paired exact-profile bootstrap conditional on fitted predictions; not full retraining uncertainty."
+}
